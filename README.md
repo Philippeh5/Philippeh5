@@ -62,6 +62,13 @@ I build these in my spare time out of curiosity, to automate my own daily tasks 
 </td>
 <td width="50%" valign="top">
 
+### 🔍 [backproof](https://github.com/Philippeh5/backproof)
+**Backtest a strategy, then try hard to prove the result wrong**
+* Catches look-ahead, cost sensitivity, luck and overfitting from one command
+* Walk-forward optimisation, option pricing, pairs, Value at Risk and market regimes
+* Command line with JSON output; no account, no order placed
+* **Stack**: `Python`, `NumPy`, `pandas`, `SciPy`
+
 </td>
 </tr>
 </table>
