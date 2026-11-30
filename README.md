@@ -49,4 +49,19 @@ I build these in my spare time out of curiosity, to automate my own daily tasks 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 [quant-projects](https://github.com/Philippeh5/quant-projects)
+**Quantitative finance projects, measured honestly**
+* Black-Scholes, Monte Carlo and a BTC implied volatility surface
+* Event-driven backtester, overfitting tests, market regimes and pairs trading
+* FreqAI models compared with random entries, and an audit of trading strategies
+* **Stack**: `Python`, `NumPy`, `pandas`, `SciPy`, `Freqtrade`
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
