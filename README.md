@@ -50,24 +50,14 @@ I build these in my spare time out of curiosity, to automate my own daily tasks 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### 📊 [quant-projects](https://github.com/Philippeh5/quant-projects)
-**Quantitative finance projects, measured honestly**
-* Black-Scholes, Monte Carlo and a BTC implied volatility surface
-* Event-driven backtester, overfitting tests, market regimes and pairs trading
-* FreqAI models compared with random entries, and an audit of trading strategies
-* **Stack**: `Python`, `NumPy`, `pandas`, `SciPy`, `Freqtrade`
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🔍 [backproof](https://github.com/Philippeh5/backproof)
 **Backtest a strategy, then try hard to prove the result wrong**
 * Catches look-ahead, cost sensitivity, luck and overfitting from one command
-* Walk-forward optimisation, option pricing, pairs, Value at Risk and market regimes
-* Command line with JSON output; no account, no order placed
-* **Stack**: `Python`, `NumPy`, `pandas`, `SciPy`
+* Quant studies in the terminal or a local web page: Monte Carlo, option pricing, Heston, Merton, GARCH, regimes, pairs, optimal execution
+* Research measured honestly: FreqAI models against random entries, and an audit of trading strategies
+* **Stack**: `Python`, `NumPy`, `pandas`, `SciPy`, `Freqtrade`
 
 </td>
 </tr>
